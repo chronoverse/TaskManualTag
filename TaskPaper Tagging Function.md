@@ -1,4 +1,4 @@
-## Requirement of a TaskPaper App tagging function
+## Requirement of a TaskPaper App Tagging Function
 
 - Make use of the TaskPaper's script customization capability. 
 - Write a function which go through every line of the task paper document and do the following,
@@ -70,4 +70,4 @@ cp AutoTag.scpt ~/Library/Scripts/Applications/TaskPaper/
 - Lines tagged @done are skipped. Lines that already have the tag are not tagged again.
 - Trailing tags are ignored when checking the last character, so `Call Bob? @today` gets @q.
 - Invisible control characters are ignored too. For example, a stray Control-T typed into a line won't stop `How to define!` from getting @p.
-- One ⌘Z undoes the whole run. A notification shows how many lines were tagged.
+- Lines tagged `@q` or `@p` are colored by the style sheet.
