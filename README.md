@@ -61,3 +61,6 @@ See [TaskPaper Tagging Function.md](TaskPaper%20Tagging%20Function.md) for setup
 `TaskPaper` does not generate any events to trigger a script natively. So
 my original thoughts on `AutoTag` would not work. With all the constraints 
 and my desire to keep things simple, I did the next best thing.
+
+## Acknowledgments
+Built with help from [Claude Code](https://claude.com/claude-code), Anthropic's AI coding assistant.
