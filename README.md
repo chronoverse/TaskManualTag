@@ -33,7 +33,13 @@ See [TaskPaper Tagging Function.md](TaskPaper%20Tagging%20Function.md) for setup
 
 1. Copy `AutoTag.scpt` to `~/Library/Scripts/Applications/TaskPaper/`.
 2. Copy `Default.less` to `~/Library/Application Support/TaskPaper/StyleSheets/` and choose the Default theme in TaskPaper. If you already have your own `Default.less`, paste the two rules from the end of this one into yours instead.
-3. Make an Automator Quick Action that runs the script, and give it a shortcut in System Settings.
+3. Make an Automator Quick Action that runs the script. Set it to receive no input in TaskPaper, and add a **Run Shell Script** action:
+
+   ![Automator Quick Action: Workflow receives no input in TaskPaper, with a Run Shell Script action that runs osascript on AutoTag.scpt](images/Automator.png)
+
+4. Save it as `AutoTag`. Then in **System Settings → Keyboard → Keyboard Shortcuts… → Services**, find AutoTag under General and give it a shortcut:
+
+   ![System Settings, Keyboard Shortcuts, Services: AutoTag under General, ticked, with the shortcut Control-Option-T](images/Shortcut.png)
 
 ## License
 
