@@ -36,11 +36,21 @@ The copies in this folder are backups. Edit the live copies, or copy changes ove
 	4. Replace the text in the action with:
 	   `osascript ~/Library/Scripts/Applications/TaskPaper/AutoTag.scpt`
 	5. Choose **File → Save** and name it `AutoTag`. Automator saves it to `~/Library/Services/AutoTag.workflow`.
+
+	The finished Quick Action, before saving:
+
+	![Automator Quick Action: Workflow receives no input in TaskPaper, with a Run Shell Script action that runs osascript on AutoTag.scpt](images/Automator.png)
+
 4. Give it the shortcut:
 	1. Open **System Settings → Keyboard → Keyboard Shortcuts… → Services**.
 	2. Under **General**, find **AutoTag**. Make sure its box is ticked.
 	3. Double-click the right side of the AutoTag row and press **⌃⌥T**.
 	4. If the shortcut doesn't stick, another app or macOS is already using it. Pick another key combination.
+
+	AutoTag under General, ticked, with ⌃⌥T:
+
+	![System Settings, Keyboard Shortcuts, Services: AutoTag under General, ticked, with the shortcut Control-Option-T](images/Shortcut.png)
+
 5. Test it: in TaskPaper, type `Test?` on a line and press ⌃⌥T. The line gets @q and turns orange.
 	- On the first run, macOS asks whether TaskPaper can control TaskPaper. Click Allow.
 	- If ⌃⌥T does nothing, run it once from the menu with **TaskPaper → Services → AutoTag**. Then try the shortcut again.
