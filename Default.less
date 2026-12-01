@@ -7,12 +7,14 @@
 
 // AutoTag colors
 
-// @p priority lines in red
-item[data-p] > run[content] {
+// @p / @followup priority lines in red
+item[data-p] > run[content],
+item[data-followup] > run[content] {
   color: rgb(220, 50, 47);
 }
 
-// @q question lines in orange
-item[data-q] > run[content] {
+// @q / @question question lines in orange
+item[data-q] > run[content],
+item[data-question] > run[content] {
   color: rgb(230, 130, 20);
 }
